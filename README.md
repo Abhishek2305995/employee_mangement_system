@@ -209,22 +209,6 @@ http://localhost:8080
 
 ---
 
-# Screenshots
-
-## Dashboard
-- Employee statistics
-- Department overview
-
-## Employee List
-- View all employees
-- Search and filter functionality
-
-## Add Employee Form
-- Add employee details
-- Validation support
-
----
-
 # Testing
 
 Run unit tests using:
@@ -285,5 +269,4 @@ This project is licensed under the MIT License.
 # Author
 
 Developed by Abhishek.
-
 ```
